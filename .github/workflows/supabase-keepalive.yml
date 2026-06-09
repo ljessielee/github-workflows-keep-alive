@@ -16,7 +16,7 @@ jobs:
             -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2Z2d5Z3NjYWpvdW5lZXhkamZvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA5MjMwMDksImV4cCI6MjA5NjQ5OTAwOX0.xguRlj6n4y5mjUzAKywC4WRWu7gj26hJ7pRH0usyAS4" \
             -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2Z2d5Z3NjYWpvdW5lZXhkamZvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA5MjMwMDksImV4cCI6MjA5NjQ5OTAwOX0.xguRlj6n4y5mjUzAKywC4WRWu7gj26hJ7pRH0usyAS4")
           echo "HTTP status: $STATUS"
-          if [[ "$STATUS" == "200" || "$STATUS" == "400" ]]; then
+          if [[ "$STATUS" == "200" || "$STATUS" == "401" ]]; then
             echo "Supabase is alive."
           else
             echo "Unexpected status: $STATUS" && exit 1
